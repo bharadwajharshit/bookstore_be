@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/*
+
+# Environment varibales
+.env
+
+# Logs
+src/logs/*
+
+# All package json
+package-lock.json
